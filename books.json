@@ -1,0 +1,86 @@
+{
+  "app": "Reboot Rise",
+  "version": 1,
+  "books": [
+    {
+      "id": "behind-screen",
+      "title": "Are You Living Behind The Screen?",
+      "subtitle": "It's time to take back control",
+      "author": "Reboot Rise",
+      "category": "Digital Wellness",
+      "cover": "images/cover1.png",
+      "pdf": "books/book1.pdf",
+      "pages": 20,
+      "description": "Screen addiction has quietly become one of modern life's greatest challenges. We're more connected than ever, yet feel more isolated. This powerful guide exposes the hidden toll of digital overload — anxiety, disrupted sleep, eye strain and lost moments — and gives you a calm, step-by-step detox strategy to reclaim your focus, energy and real life.",
+      "highlights": [
+        "Understand digital overload: 7h scrolling, 58 phone checks a day",
+        "A 4-week detox plan — Awareness, Boundaries, Reduction, Transformation",
+        "Rediscover life beyond screens: movement, reading & reflection"
+      ],
+      "quote": "Freedom awaits beyond the screen.",
+      "quote_by": "Reboot Rise",
+      "tags": ["Detox", "Focus", "Screen Time", "Mindfulness"],
+      "accent": "#2EC5D3"
+    },
+    {
+      "id": "daily-doses",
+      "title": "Daily Doses of Motivation",
+      "subtitle": "Fuel your day with powerful words",
+      "author": "Reboot Rise",
+      "category": "Motivation",
+      "cover": "images/cover2.png",
+      "pdf": "books/book2.pdf",
+      "pages": 20,
+      "description": "Fuel your day with powerful words that inspire action, confidence and growth. A daily companion of timeless quotes and affirmations — from Steve Jobs to Mark Twain — each paired with a simple takeaway you can apply today.",
+      "highlights": [
+        "20 doses of motivation with a takeaway for every quote",
+        "Daily affirmations to start and end your day with energy",
+        "Short, swipeable pages — perfect for a morning spark"
+      ],
+      "quote": "The only way to do great work is to love what you do.",
+      "quote_by": "Steve Jobs",
+      "tags": ["Quotes", "Affirmations", "Morning", "Success"],
+      "accent": "#F2C14E"
+    },
+    {
+      "id": "new-day",
+      "title": "New Day, New You",
+      "subtitle": "Daily motivation to grow",
+      "author": "Reboot Rise",
+      "category": "Daily Growth",
+      "cover": "images/cover3.png",
+      "pdf": "books/book3.pdf",
+      "pages": 20,
+      "description": "Every morning is a blank canvas waiting for your masterpiece. New Day, New You pairs inspiring quotes with gentle affirmations that help you reset, breathe and move forward with intention — one small step at a time.",
+      "highlights": [
+        "Wake with purpose, take action, practise gratitude",
+        "Progress, not perfection — embrace discomfort as growth",
+        "A fresh-start routine for every single sunrise"
+      ],
+      "quote": "Every day is a new beginning. Take a deep breath and start again.",
+      "quote_by": "Unknown",
+      "tags": ["Habits", "Growth", "Gratitude", "Fresh Start"],
+      "accent": "#3BB77E"
+    },
+    {
+      "id": "rise-strong",
+      "title": "Rise Strong",
+      "subtitle": "Motivation for tough times",
+      "author": "Reboot Rise",
+      "category": "Resilience",
+      "cover": "images/cover4.png",
+      "pdf": "books/book4.pdf",
+      "pages": 20,
+      "description": "For the days when everything feels heavy. Rise Strong is a collection of strength for tough times — honest about pain, rooted in hope, and built around one truth: you have survived 100% of your worst days. No storm lasts forever.",
+      "highlights": [
+        "Courage for hard seasons, one breath at a time",
+        "Reframe rock bottom as a solid foundation to rebuild on",
+        "Hope-filled reminders that your comeback story is being written"
+      ],
+      "quote": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+      "quote_by": "Nelson Mandela",
+      "tags": ["Resilience", "Courage", "Hope", "Comeback"],
+      "accent": "#1D7FE0"
+    }
+  ]
+}
