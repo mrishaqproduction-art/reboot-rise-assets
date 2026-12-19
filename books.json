@@ -19,7 +19,12 @@
       ],
       "quote": "Freedom awaits beyond the screen.",
       "quote_by": "Reboot Rise",
-      "tags": ["Detox", "Focus", "Screen Time", "Mindfulness"],
+      "tags": [
+        "Detox",
+        "Focus",
+        "Screen Time",
+        "Mindfulness"
+      ],
       "accent": "#2EC5D3"
     },
     {
@@ -39,7 +44,12 @@
       ],
       "quote": "The only way to do great work is to love what you do.",
       "quote_by": "Steve Jobs",
-      "tags": ["Quotes", "Affirmations", "Morning", "Success"],
+      "tags": [
+        "Quotes",
+        "Affirmations",
+        "Morning",
+        "Success"
+      ],
       "accent": "#F2C14E"
     },
     {
@@ -59,7 +69,12 @@
       ],
       "quote": "Every day is a new beginning. Take a deep breath and start again.",
       "quote_by": "Unknown",
-      "tags": ["Habits", "Growth", "Gratitude", "Fresh Start"],
+      "tags": [
+        "Habits",
+        "Growth",
+        "Gratitude",
+        "Fresh Start"
+      ],
       "accent": "#3BB77E"
     },
     {
@@ -79,8 +94,50 @@
       ],
       "quote": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
       "quote_by": "Nelson Mandela",
-      "tags": ["Resilience", "Courage", "Hope", "Comeback"],
+      "tags": [
+        "Resilience",
+        "Courage",
+        "Hope",
+        "Comeback"
+      ],
       "accent": "#1D7FE0"
+    }
+  ],
+  "quotes": [
+    {
+      "day": "Monday",
+      "quote": "The only way to do great work is to love what you do.",
+      "by": "Steve Jobs"
+    },
+    {
+      "day": "Tuesday",
+      "quote": "Believe you can and you're halfway there.",
+      "by": "Theodore Roosevelt"
+    },
+    {
+      "day": "Wednesday",
+      "quote": "The secret of getting ahead is getting started.",
+      "by": "Mark Twain"
+    },
+    {
+      "day": "Thursday",
+      "quote": "The future belongs to those who believe in the beauty of their dreams.",
+      "by": "Eleanor Roosevelt"
+    },
+    {
+      "day": "Friday",
+      "quote": "The only impossible journey is the one you never begin.",
+      "by": "Tony Robbins"
+    },
+    {
+      "day": "Saturday",
+      "quote": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+      "by": "Nelson Mandela"
+    },
+    {
+      "day": "Sunday",
+      "quote": "You are never too old to set another goal or to dream a new dream.",
+      "by": "C.S. Lewis"
     }
   ]
 }
